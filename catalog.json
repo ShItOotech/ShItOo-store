@@ -12,7 +12,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.adshield-6.apk",
    "icon": "icons/com.shitoo.adshield.png",
    "note": "",
-   "updated": 1796225282993
+   "updated": 1796225665713
   },
   {
    "pkg": "com.ahmed.applock",
@@ -25,7 +25,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.applock-23.apk",
    "icon": "icons/com.ahmed.applock.png",
    "note": "",
-   "updated": 1796225287002
+   "updated": 1796225669161
   },
   {
    "pkg": "com.shitoo.cutpro",
@@ -38,7 +38,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.cutpro-12.apk",
    "icon": "icons/com.shitoo.cutpro.png",
    "note": "",
-   "updated": 1796225294153
+   "updated": 1796225675289
   },
   {
    "pkg": "com.ahmed.dishtv",
@@ -51,7 +51,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.dishtv-6.apk",
    "icon": "icons/com.ahmed.dishtv.png",
    "note": "",
-   "updated": 1796225297775
+   "updated": 1796225679116
   },
   {
    "pkg": "com.ahmed.xdl",
@@ -64,7 +64,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.xdl-70.apk",
    "icon": "icons/com.ahmed.xdl.png",
    "note": "",
-   "updated": 1796225301683
+   "updated": 1796225683736
   },
   {
    "pkg": "com.ahmed.pixcraft",
@@ -77,7 +77,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.pixcraft-1.apk",
    "icon": "icons/com.ahmed.pixcraft.png",
    "note": "",
-   "updated": 1796225305154
+   "updated": 1796225687126
   },
   {
    "pkg": "com.shitoo.radio",
@@ -90,20 +90,20 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.radio-5.apk",
    "icon": "icons/com.shitoo.radio.png",
    "note": "",
-   "updated": 1796225308599
+   "updated": 1796225690264
   },
   {
    "pkg": "com.shitoo.salati",
    "name": "صلاتي",
    "desc": "مواقيت الصلاة والأذان وويدجتس",
-   "versionName": "1.24",
-   "versionCode": 25,
+   "versionName": "1.25",
+   "versionCode": 26,
    "size": 36860178,
-   "sha256": "a55939c18456609fe44faf7d2666dad3f2e3ad0cf478cd800a657bedfaf4a92e",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.salati-25.apk",
+   "sha256": "1cdea5d37022c83601e025f42758ef5590bb3418b4f39510a60faf72c070a9ed",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.salati-26.apk",
    "icon": "icons/com.shitoo.salati.png",
    "note": "",
-   "updated": 1796225313303
+   "updated": 1796225695445
   },
   {
    "pkg": "com.ahmed.statussplit",
@@ -116,7 +116,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.statussplit-11.apk",
    "icon": "icons/com.ahmed.statussplit.png",
    "note": "",
-   "updated": 1796225316689
+   "updated": 1796225698863
   },
   {
    "pkg": "com.shitoo.store",
@@ -129,7 +129,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.store-9.apk",
    "icon": "icons/com.shitoo.store.png",
    "note": "",
-   "updated": 1796225319972
+   "updated": 1796225702164
   },
   {
    "pkg": "com.shitoo.voicex",
@@ -142,7 +142,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.voicex-4.apk",
    "icon": "icons/com.shitoo.voicex.png",
    "note": "",
-   "updated": 1796225325668
+   "updated": 1796225707581
   },
   {
    "pkg": "com.shitoo.vocal",
@@ -155,7 +155,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.vocal-9.apk",
    "icon": "icons/com.shitoo.vocal.png",
    "note": "",
-   "updated": 1796225334545
+   "updated": 1796225715263
   },
   {
    "pkg": "com.omelsaad.wattnow",
@@ -168,7 +168,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.omelsaad.wattnow-10.apk",
    "icon": "icons/com.omelsaad.wattnow.png",
    "note": "",
-   "updated": 1796225337987
+   "updated": 1796225718729
   }
  ]
 }
