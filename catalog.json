@@ -5,14 +5,14 @@
    "pkg": "com.shitoo.adshield",
    "name": "AdShield",
    "desc": "حاجب إعلانات للموبايل كله",
-   "versionName": "1.6",
-   "versionCode": 7,
+   "versionName": "1.7",
+   "versionCode": 8,
    "size": 3019381,
-   "sha256": "aa20188774b5ea0532a106ee6b0b5d96c2f109d5f21baa6a206554c58acb899a",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.adshield-7.apk",
+   "sha256": "47891f694d21130a766cc192216e2499af35b0ce039d31eef026b4e45362ad0c",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.adshield-8.apk",
    "icon": "icons/com.shitoo.adshield.png",
    "note": "",
-   "updated": 1796295047633
+   "updated": 1796295197491
   },
   {
    "pkg": "com.ahmed.applock",
@@ -25,7 +25,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.applock-24.apk",
    "icon": "icons/com.ahmed.applock.png",
    "note": "",
-   "updated": 1796295050899
+   "updated": 1796295200805
   },
   {
    "pkg": "com.shitoo.cutpro",
@@ -38,7 +38,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.cutpro-13.apk",
    "icon": "icons/com.shitoo.cutpro.png",
    "note": "",
-   "updated": 1796295056687
+   "updated": 1796295206599
   },
   {
    "pkg": "com.ahmed.dishtv",
@@ -51,7 +51,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.dishtv-7.apk",
    "icon": "icons/com.ahmed.dishtv.png",
    "note": "",
-   "updated": 1796295060310
+   "updated": 1796295210616
   },
   {
    "pkg": "com.ahmed.xdl",
@@ -64,7 +64,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.xdl-72.apk",
    "icon": "icons/com.ahmed.xdl.png",
    "note": "",
-   "updated": 1796295064601
+   "updated": 1796295214813
   },
   {
    "pkg": "com.ahmed.pixcraft",
@@ -77,7 +77,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.pixcraft-2.apk",
    "icon": "icons/com.ahmed.pixcraft.png",
    "note": "",
-   "updated": 1796295067950
+   "updated": 1796295218632
   },
   {
    "pkg": "com.shitoo.radio",
@@ -90,7 +90,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.radio-6.apk",
    "icon": "icons/com.shitoo.radio.png",
    "note": "",
-   "updated": 1796295071081
+   "updated": 1796295222298
   },
   {
    "pkg": "com.shitoo.salati",
@@ -103,7 +103,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.salati-32.apk",
    "icon": "icons/com.shitoo.salati.png",
    "note": "",
-   "updated": 1796295076344
+   "updated": 1796295227284
   },
   {
    "pkg": "com.ahmed.statussplit",
@@ -116,7 +116,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.statussplit-12.apk",
    "icon": "icons/com.ahmed.statussplit.png",
    "note": "",
-   "updated": 1796295079860
+   "updated": 1796295230580
   },
   {
    "pkg": "com.shitoo.store",
@@ -129,7 +129,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.store-12.apk",
    "icon": "icons/com.shitoo.store.png",
    "note": "",
-   "updated": 1796295083033
+   "updated": 1796295233874
   },
   {
    "pkg": "com.ahmed.vidring",
@@ -142,7 +142,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.vidring-44.apk",
    "icon": "icons/com.ahmed.vidring.png",
    "note": "",
-   "updated": 1796295085450
+   "updated": 1796295237407
   },
   {
    "pkg": "com.shitoo.voicex",
@@ -155,7 +155,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.voicex-5.apk",
    "icon": "icons/com.shitoo.voicex.png",
    "note": "",
-   "updated": 1796295090925
+   "updated": 1796295242967
   },
   {
    "pkg": "com.shitoo.vocal",
@@ -168,7 +168,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.vocal-10.apk",
    "icon": "icons/com.shitoo.vocal.png",
    "note": "",
-   "updated": 1796295098176
+   "updated": 1796295250179
   },
   {
    "pkg": "com.omelsaad.wattnow",
@@ -181,7 +181,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.omelsaad.wattnow-11.apk",
    "icon": "icons/com.omelsaad.wattnow.png",
    "note": "",
-   "updated": 1796295101300
+   "updated": 1796295253652
   }
  ]
 }
