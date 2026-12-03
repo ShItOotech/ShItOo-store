@@ -12,7 +12,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.adshield-6.apk",
    "icon": "icons/com.shitoo.adshield.png",
    "note": "",
-   "updated": 1796283032272
+   "updated": 1796283562597
   },
   {
    "pkg": "com.ahmed.applock",
@@ -25,7 +25,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.applock-23.apk",
    "icon": "icons/com.ahmed.applock.png",
    "note": "",
-   "updated": 1796283035667
+   "updated": 1796283566218
   },
   {
    "pkg": "com.shitoo.cutpro",
@@ -38,7 +38,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.cutpro-12.apk",
    "icon": "icons/com.shitoo.cutpro.png",
    "note": "",
-   "updated": 1796283042621
+   "updated": 1796283572652
   },
   {
    "pkg": "com.ahmed.dishtv",
@@ -51,7 +51,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.dishtv-6.apk",
    "icon": "icons/com.ahmed.dishtv.png",
    "note": "",
-   "updated": 1796283045894
+   "updated": 1796283576745
   },
   {
    "pkg": "com.ahmed.xdl",
@@ -64,7 +64,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.xdl-71.apk",
    "icon": "icons/com.ahmed.xdl.png",
    "note": "",
-   "updated": 1796283050302
+   "updated": 1796283581388
   },
   {
    "pkg": "com.ahmed.pixcraft",
@@ -77,7 +77,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.pixcraft-1.apk",
    "icon": "icons/com.ahmed.pixcraft.png",
    "note": "",
-   "updated": 1796283053897
+   "updated": 1796283585116
   },
   {
    "pkg": "com.shitoo.radio",
@@ -90,20 +90,20 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.radio-5.apk",
    "icon": "icons/com.shitoo.radio.png",
    "note": "",
-   "updated": 1796283057017
+   "updated": 1796283588242
   },
   {
    "pkg": "com.shitoo.salati",
    "name": "صلاتي",
    "desc": "مواقيت الصلاة والأذان وويدجتس",
-   "versionName": "1.29",
-   "versionCode": 30,
-   "size": 36868370,
-   "sha256": "7766ee961f8d428580c67ee20a7ac2e8dff3d1763cb757fd6f96782df25dfc70",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.salati-30.apk",
+   "versionName": "1.30",
+   "versionCode": 31,
+   "size": 36864274,
+   "sha256": "2da16075640cfff78427c168c6f09015fc76cb5ca0e5f8add40fd62b17eddd41",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.salati-31.apk",
    "icon": "icons/com.shitoo.salati.png",
    "note": "",
-   "updated": 1796283061525
+   "updated": 1796283592795
   },
   {
    "pkg": "com.ahmed.statussplit",
@@ -116,7 +116,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.statussplit-11.apk",
    "icon": "icons/com.ahmed.statussplit.png",
    "note": "",
-   "updated": 1796283064826
+   "updated": 1796283596051
   },
   {
    "pkg": "com.shitoo.store",
@@ -129,7 +129,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.store-10.apk",
    "icon": "icons/com.shitoo.store.png",
    "note": "",
-   "updated": 1796283068075
+   "updated": 1796283599271
   },
   {
    "pkg": "com.shitoo.voicex",
@@ -142,7 +142,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.voicex-4.apk",
    "icon": "icons/com.shitoo.voicex.png",
    "note": "",
-   "updated": 1796283073565
+   "updated": 1796283605303
   },
   {
    "pkg": "com.shitoo.vocal",
@@ -155,7 +155,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.vocal-9.apk",
    "icon": "icons/com.shitoo.vocal.png",
    "note": "",
-   "updated": 1796283082156
+   "updated": 1796283612182
   },
   {
    "pkg": "com.omelsaad.wattnow",
@@ -168,7 +168,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.omelsaad.wattnow-10.apk",
    "icon": "icons/com.omelsaad.wattnow.png",
    "note": "",
-   "updated": 1796283085838
+   "updated": 1796283615524
   }
  ]
 }
