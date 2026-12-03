@@ -5,14 +5,14 @@
    "pkg": "com.shitoo.adshield",
    "name": "AdShield",
    "desc": "حاجب إعلانات للموبايل كله",
-   "versionName": "1.5",
-   "versionCode": 6,
-   "size": 3015285,
-   "sha256": "e590e88111cbb948a4ca73d1358e62fb8ff6fc99f385a692cdf47a97ce8e8449",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.adshield-6.apk",
+   "versionName": "1.6",
+   "versionCode": 7,
+   "size": 3019381,
+   "sha256": "aa20188774b5ea0532a106ee6b0b5d96c2f109d5f21baa6a206554c58acb899a",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.adshield-7.apk",
    "icon": "icons/com.shitoo.adshield.png",
    "note": "",
-   "updated": 1796293072320
+   "updated": 1796293189603
   },
   {
    "pkg": "com.ahmed.applock",
@@ -25,46 +25,46 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.applock-24.apk",
    "icon": "icons/com.ahmed.applock.png",
    "note": "",
-   "updated": 1796293075038
+   "updated": 1796293193133
   },
   {
    "pkg": "com.shitoo.cutpro",
    "name": "CutPro",
    "desc": "محرر فيديو: قص وسرعة وفلاتر وتصدير بجودة عالية",
-   "versionName": "12.0",
-   "versionCode": 12,
-   "size": 57303759,
-   "sha256": "06018a4a386730178aadc2b1693d9845f59f917c9b54257c5ff10794726c7ea6",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.cutpro-12.apk",
+   "versionName": "13.0",
+   "versionCode": 13,
+   "size": 57320143,
+   "sha256": "4e18453187c947a98ad28be02da9f7a59808ff0972c7fd7fb8d00976c533444c",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.cutpro-13.apk",
    "icon": "icons/com.shitoo.cutpro.png",
    "note": "",
-   "updated": 1796293081103
+   "updated": 1796293199148
   },
   {
    "pkg": "com.ahmed.dishtv",
    "name": "DishTV",
    "desc": "قنوات تلفزيون مباشرة",
-   "versionName": "6.0",
-   "versionCode": 6,
-   "size": 3776894,
-   "sha256": "932b82a05c76e372d0c98cf6dd9a6077b6ea5504b019dbfc7dbf6ae84af99996",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.dishtv-6.apk",
+   "versionName": "7.0",
+   "versionCode": 7,
+   "size": 3782218,
+   "sha256": "239dc4cc287e8db4fd495d26ebfcd69cd6aa89454ecb2e912f4831803c59e6eb",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.dishtv-7.apk",
    "icon": "icons/com.ahmed.dishtv.png",
    "note": "",
-   "updated": 1796293085020
+   "updated": 1796293201998
   },
   {
    "pkg": "com.ahmed.xdl",
    "name": "LinkSave",
    "desc": "تحميل فيديوهات من فيسبوك وانستجرام وX وتيك توك وغيرهم",
-   "versionName": "71",
-   "versionCode": 71,
-   "size": 22087145,
-   "sha256": "cb1fd72e5b8c1d597c8058b2a9c201bce1cc298e4a17ba38a05467642cc041b3",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.xdl-71.apk",
+   "versionName": "72",
+   "versionCode": 72,
+   "size": 22091609,
+   "sha256": "33110cc69d5f761fd64a020f41b4f1da9cbad953ba57e2878935d754f500b455",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.xdl-72.apk",
    "icon": "icons/com.ahmed.xdl.png",
    "note": "",
-   "updated": 1796293090338
+   "updated": 1796293206103
   },
   {
    "pkg": "com.ahmed.pixcraft",
@@ -77,20 +77,20 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.pixcraft-1.apk",
    "icon": "icons/com.ahmed.pixcraft.png",
    "note": "",
-   "updated": 1796293093989
+   "updated": 1796293209585
   },
   {
    "pkg": "com.shitoo.radio",
    "name": "راديو مصر",
    "desc": "إذاعات القرآن وإف إم المصرية",
-   "versionName": "1.4",
-   "versionCode": 5,
-   "size": 91739,
-   "sha256": "d11ebcdc69c60823f187ba1a93c4a51c832d09bfb8960d39d0079b17fd7e6b84",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.radio-5.apk",
+   "versionName": "1.5",
+   "versionCode": 6,
+   "size": 99931,
+   "sha256": "2e795cc27a86b71cb86ff7e64d0af0ffd57b44ace0fbe1635747676811dfb05f",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.radio-6.apk",
    "icon": "icons/com.shitoo.radio.png",
    "note": "",
-   "updated": 1796293097731
+   "updated": 1796293212529
   },
   {
    "pkg": "com.shitoo.salati",
@@ -103,20 +103,20 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.salati-32.apk",
    "icon": "icons/com.shitoo.salati.png",
    "note": "",
-   "updated": 1796293103394
+   "updated": 1796293218023
   },
   {
    "pkg": "com.ahmed.statussplit",
    "name": "StatusSplit",
    "desc": "تقسيم الحالات وحفظها",
-   "versionName": "1.10",
-   "versionCode": 11,
-   "size": 62020,
-   "sha256": "41701a58ac588412235e605bb236a993a2edec393f1391a9125c5788e5ce93c7",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.statussplit-11.apk",
+   "versionName": "1.11",
+   "versionCode": 12,
+   "size": 66116,
+   "sha256": "a65f23571b7a311331cc41bc1ba5f31ab1e61844649e69196469b7dba19b4ee3",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.statussplit-12.apk",
    "icon": "icons/com.ahmed.statussplit.png",
    "note": "",
-   "updated": 1796293107016
+   "updated": 1796293220677
   },
   {
    "pkg": "com.shitoo.store",
@@ -129,46 +129,46 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.store-10.apk",
    "icon": "icons/com.shitoo.store.png",
    "note": "",
-   "updated": 1796293110188
+   "updated": 1796293224392
   },
   {
    "pkg": "com.shitoo.voicex",
    "name": "VoiceX",
    "desc": "تغيير الصوت بتأثيرات وذكاء اصطناعي",
-   "versionName": "4.0",
-   "versionCode": 4,
-   "size": 45434404,
-   "sha256": "c8723d267081d926172db8217c13a14eef3df8388f9cfe515448b51176305e66",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.voicex-4.apk",
+   "versionName": "4.1",
+   "versionCode": 5,
+   "size": 45438500,
+   "sha256": "ab3152affbe8536d742d0736f9a51ebcb37c5873e63b2dd359623eb16d0975d7",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.voicex-5.apk",
    "icon": "icons/com.shitoo.voicex.png",
    "note": "",
-   "updated": 1796293115518
+   "updated": 1796293229517
   },
   {
    "pkg": "com.shitoo.vocal",
    "name": "VoxSplit",
    "desc": "فصل الصوت عن الموسيقى وتحسين الصوت",
-   "versionName": "1.8",
-   "versionCode": 9,
-   "size": 93783432,
-   "sha256": "8c780a86e687fe377b8844447dfc2921c9f9ddac041d8461b6404a8e1d0254aa",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.vocal-9.apk",
+   "versionName": "1.9",
+   "versionCode": 10,
+   "size": 93787528,
+   "sha256": "eeb1965cefd2a85726a4a4d6bdf99e10ee2c5ba5b5386935f1a3012434012e36",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.vocal-10.apk",
    "icon": "icons/com.shitoo.vocal.png",
    "note": "",
-   "updated": 1796293122311
+   "updated": 1796293236087
   },
   {
    "pkg": "com.omelsaad.wattnow",
    "name": "WattNow",
    "desc": "قياس قدرة الشحن بالواط",
-   "versionName": "10",
-   "versionCode": 10,
-   "size": 140502,
-   "sha256": "b3d388a3c7e39325b381b1a4d30a2116d7d3d87274cbb6c830ae2a426e5dec5b",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.omelsaad.wattnow-10.apk",
+   "versionName": "11",
+   "versionCode": 11,
+   "size": 148694,
+   "sha256": "1eb4043297e7113adb3b644ce29cd923cb0c2c994c2855801a61296110430e59",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.omelsaad.wattnow-11.apk",
    "icon": "icons/com.omelsaad.wattnow.png",
    "note": "",
-   "updated": 1796293125968
+   "updated": 1796293238926
   }
  ]
 }
