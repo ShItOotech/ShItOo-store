@@ -12,20 +12,20 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.adshield-6.apk",
    "icon": "icons/com.shitoo.adshield.png",
    "note": "",
-   "updated": 1796290462425
+   "updated": 1796293072320
   },
   {
    "pkg": "com.ahmed.applock",
    "name": "AppLock",
    "desc": "قفل التطبيقات بالبصمة وتحكم في الإنترنت لكل تطبيق",
-   "versionName": "23.0",
-   "versionCode": 23,
-   "size": 123962,
-   "sha256": "8e22c46dad4fc86c7835ca45ec9cc7ba19cdab0c6734cae5d5e62e173cf0a761",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.applock-23.apk",
+   "versionName": "24.0",
+   "versionCode": 24,
+   "size": 128058,
+   "sha256": "1efd7b8cdce7c74e353b1f4210aac4c95b58bc911911bd7b41fe981fc6f387ba",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.applock-24.apk",
    "icon": "icons/com.ahmed.applock.png",
    "note": "",
-   "updated": 1796290465623
+   "updated": 1796293075038
   },
   {
    "pkg": "com.shitoo.cutpro",
@@ -38,7 +38,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.cutpro-12.apk",
    "icon": "icons/com.shitoo.cutpro.png",
    "note": "",
-   "updated": 1796290471589
+   "updated": 1796293081103
   },
   {
    "pkg": "com.ahmed.dishtv",
@@ -51,7 +51,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.dishtv-6.apk",
    "icon": "icons/com.ahmed.dishtv.png",
    "note": "",
-   "updated": 1796290474979
+   "updated": 1796293085020
   },
   {
    "pkg": "com.ahmed.xdl",
@@ -64,7 +64,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.xdl-71.apk",
    "icon": "icons/com.ahmed.xdl.png",
    "note": "",
-   "updated": 1796290479666
+   "updated": 1796293090338
   },
   {
    "pkg": "com.ahmed.pixcraft",
@@ -77,7 +77,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.pixcraft-1.apk",
    "icon": "icons/com.ahmed.pixcraft.png",
    "note": "",
-   "updated": 1796290483032
+   "updated": 1796293093989
   },
   {
    "pkg": "com.shitoo.radio",
@@ -90,7 +90,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.radio-5.apk",
    "icon": "icons/com.shitoo.radio.png",
    "note": "",
-   "updated": 1796290486894
+   "updated": 1796293097731
   },
   {
    "pkg": "com.shitoo.salati",
@@ -103,7 +103,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.salati-32.apk",
    "icon": "icons/com.shitoo.salati.png",
    "note": "",
-   "updated": 1796290494096
+   "updated": 1796293103394
   },
   {
    "pkg": "com.ahmed.statussplit",
@@ -116,7 +116,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.statussplit-11.apk",
    "icon": "icons/com.ahmed.statussplit.png",
    "note": "",
-   "updated": 1796290497327
+   "updated": 1796293107016
   },
   {
    "pkg": "com.shitoo.store",
@@ -129,7 +129,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.store-10.apk",
    "icon": "icons/com.shitoo.store.png",
    "note": "",
-   "updated": 1796290500655
+   "updated": 1796293110188
   },
   {
    "pkg": "com.shitoo.voicex",
@@ -142,7 +142,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.voicex-4.apk",
    "icon": "icons/com.shitoo.voicex.png",
    "note": "",
-   "updated": 1796290506525
+   "updated": 1796293115518
   },
   {
    "pkg": "com.shitoo.vocal",
@@ -155,7 +155,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.vocal-9.apk",
    "icon": "icons/com.shitoo.vocal.png",
    "note": "",
-   "updated": 1796290515344
+   "updated": 1796293122311
   },
   {
    "pkg": "com.omelsaad.wattnow",
@@ -168,7 +168,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.omelsaad.wattnow-10.apk",
    "icon": "icons/com.omelsaad.wattnow.png",
    "note": "",
-   "updated": 1796290518739
+   "updated": 1796293125968
   }
  ]
 }
