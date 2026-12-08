@@ -248,6 +248,19 @@
    "icon": "icons/com.shitoo.noisemix.png",
    "note": "",
    "updated": 1796770863680
+  },
+  {
+   "pkg": "com.shitoo.sayit",
+   "name": "SayIt",
+   "desc": "حوّل أي نص لصوت بصوت أم السعد",
+   "versionName": "1",
+   "versionCode": 1,
+   "size": 74291,
+   "sha256": "69b74ac0abcce872c9c9d801954891a28240577a1d64b642d46ac9a91411a9d9",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.sayit-1.apk",
+   "icon": "icons/com.shitoo.sayit.png",
+   "note": "",
+   "updated": 1796771167219
   }
  ]
 }
