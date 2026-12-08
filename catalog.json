@@ -235,6 +235,19 @@
    "icon": "icons/com.omelsaad.wattnow.png",
    "note": "",
    "updated": 1796714997501
+  },
+  {
+   "pkg": "com.shitoo.noisemix",
+   "name": "NoiseMix",
+   "desc": "ميكس أصوات للنوم: مطر وقطر ورياح وغيرها",
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 7493088,
+   "sha256": "c2ab12ef117d9f01c1f05d2933fda9e902e5617f63a84d7555c77cbdaa4a9bdf",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.noisemix-1.apk",
+   "icon": "icons/com.shitoo.noisemix.png",
+   "note": "",
+   "updated": 1796770863680
   }
  ]
 }
