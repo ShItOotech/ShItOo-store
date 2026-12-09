@@ -97,14 +97,14 @@
    "pkg": "com.shitoo.netradar",
    "name": "NetRadar",
    "desc": "يكشف الأجهزة المتصلة بنفس الواي فاي",
-   "versionName": "1.1",
-   "versionCode": 2,
-   "size": 459377,
-   "sha256": "cf73f98808f130296b175ed81b1ce8cd23065e75efeaf167cfb794c5fca351d1",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.netradar-2.apk",
+   "versionName": "1.2",
+   "versionCode": 3,
+   "size": 455281,
+   "sha256": "53f7dba0225c6592964fae0a9d385576c61d3a22ad181ea91dba76d0b8460598",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.netradar-3.apk",
    "icon": "icons/com.shitoo.netradar.png",
    "note": "",
-   "updated": 1796836480272
+   "updated": 1796836955596
   },
   {
    "pkg": "com.ahmed.pixcraft",
