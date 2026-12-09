@@ -253,14 +253,14 @@
       "pkg": "com.shitoo.sayit",
       "name": "SayIt",
       "desc": "حوّل أي نص لصوت بصوت أم السعد",
-      "versionName": "13",
-      "versionCode": 13,
+      "versionName": "14",
+      "versionCode": 14,
       "size": 274995,
-      "sha256": "4324e337accfaaa30ca2b1bab7e912c483f5ee8c88a81a34d38ff7805500b092",
-      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.sayit-13.apk",
+      "sha256": "b9432aabce838b92190eaca0b14642d4a6a424ab6ab40035af7c2d14c28dd51c",
+      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.sayit-14.apk",
       "icon": "icons/com.shitoo.sayit.png",
       "note": "",
-      "updated": 1796842435372
+      "updated": 1796842585910
     },
     {
       "pkg": "com.shitoo.playalong",
