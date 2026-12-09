@@ -12,7 +12,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.adshield-8.apk",
    "icon": "icons/com.shitoo.adshield.png",
    "note": "",
-   "updated": 1796714936044
+   "updated": 1796836707020
   },
   {
    "pkg": "com.ahmed.applock",
@@ -25,7 +25,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.applock-24.apk",
    "icon": "icons/com.ahmed.applock.png",
    "note": "",
-   "updated": 1796714938804
+   "updated": 1796836709873
   },
   {
    "pkg": "com.shitoo.cutpro",
@@ -38,7 +38,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.cutpro-13.apk",
    "icon": "icons/com.shitoo.cutpro.png",
    "note": "",
-   "updated": 1796714945025
+   "updated": 1796836715914
   },
   {
    "pkg": "com.ahmed.dishtv",
@@ -51,7 +51,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.dishtv-7.apk",
    "icon": "icons/com.ahmed.dishtv.png",
    "note": "",
-   "updated": 1796714948323
+   "updated": 1796836718825
   },
   {
    "pkg": "com.ahmed.guide",
@@ -64,7 +64,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.guide-14.apk",
    "icon": "icons/com.ahmed.guide.png",
    "note": "",
-   "updated": 1796714950988,
+   "updated": 1796836721576,
    "hidden": true
   },
   {
@@ -78,7 +78,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.xdl-83.apk",
    "icon": "icons/com.ahmed.xdl.png",
    "note": "",
-   "updated": 1796714954683
+   "updated": 1796836725564
   },
   {
    "pkg": "com.shitoo.mixcraft",
@@ -91,20 +91,20 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.mixcraft-12.apk",
    "icon": "icons/com.shitoo.mixcraft.png",
    "note": "",
-   "updated": 1796714957545
+   "updated": 1796836728544
   },
   {
    "pkg": "com.shitoo.netradar",
    "name": "NetRadar",
    "desc": "يكشف الأجهزة المتصلة بنفس الواي فاي",
-   "versionName": "1.1",
-   "versionCode": 2,
-   "size": 459377,
-   "sha256": "cf73f98808f130296b175ed81b1ce8cd23065e75efeaf167cfb794c5fca351d1",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.netradar-2.apk",
+   "versionName": "1.0",
+   "versionCode": 1,
+   "size": 451185,
+   "sha256": "520df4c2d7b05413ca02d8dafbd2a879b3e42856d9d8a72ee1dfc6a3065f4dfb",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.netradar-1.apk",
    "icon": "icons/com.shitoo.netradar.png",
    "note": "",
-   "updated": 1796836480272
+   "updated": 1796836731472
   },
   {
    "pkg": "com.ahmed.pixcraft",
@@ -117,20 +117,20 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.pixcraft-2.apk",
    "icon": "icons/com.ahmed.pixcraft.png",
    "note": "",
-   "updated": 1796714963610
+   "updated": 1796836734299
   },
   {
    "pkg": "com.ahmed.playvue",
    "name": "SamVideo",
    "desc": "مشغل فيديو",
-   "versionName": "3.4",
-   "versionCode": 10,
-   "size": 60717624,
-   "sha256": "7a8587c130e42bb2d89eb3247d257616cda0d31e761a22c4b6e3a6366ce533dc",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.playvue-10.apk",
+   "versionName": "3.5",
+   "versionCode": 11,
+   "size": 60721720,
+   "sha256": "7a80ba23df831ae383410ac374725ad193916e9fc51fd49f7bb7abb9ad1c172c",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.playvue-11.apk",
    "icon": "icons/com.ahmed.playvue.png",
    "note": "",
-   "updated": 1796714969179
+   "updated": 1796836739350
   },
   {
    "pkg": "com.shitoo.radio",
@@ -143,7 +143,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.radio-6.apk",
    "icon": "icons/com.shitoo.radio.png",
    "note": "",
-   "updated": 1796714971749
+   "updated": 1796836742073
   },
   {
    "pkg": "com.shitoo.salati",
@@ -156,7 +156,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.salati-34.apk",
    "icon": "icons/com.shitoo.salati.png",
    "note": "",
-   "updated": 1796714975822
+   "updated": 1796836746806
   },
   {
    "pkg": "com.ahmed.statussplit",
@@ -169,7 +169,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.statussplit-12.apk",
    "icon": "icons/com.ahmed.statussplit.png",
    "note": "",
-   "updated": 1796714979103
+   "updated": 1796836749473
   },
   {
    "pkg": "com.shitoo.store",
@@ -182,7 +182,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.store-13.apk",
    "icon": "icons/com.shitoo.store.png",
    "note": "",
-   "updated": 1796714981487
+   "updated": 1796836752371
   },
   {
    "pkg": "com.ahmed.vidring",
@@ -195,7 +195,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.vidring-45.apk",
    "icon": "icons/com.ahmed.vidring.png",
    "note": "",
-   "updated": 1796714983931
+   "updated": 1796836755450
   },
   {
    "pkg": "com.shitoo.voicex",
@@ -208,7 +208,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.voicex-5.apk",
    "icon": "icons/com.shitoo.voicex.png",
    "note": "",
-   "updated": 1796714988203
+   "updated": 1796836760617
   },
   {
    "pkg": "com.shitoo.vocal",
@@ -221,7 +221,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.vocal-10.apk",
    "icon": "icons/com.shitoo.vocal.png",
    "note": "",
-   "updated": 1796714994817
+   "updated": 1796836767091
   },
   {
    "pkg": "com.omelsaad.wattnow",
@@ -234,46 +234,7 @@
    "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.omelsaad.wattnow-11.apk",
    "icon": "icons/com.omelsaad.wattnow.png",
    "note": "",
-   "updated": 1796714997501
-  },
-  {
-   "pkg": "com.shitoo.noisemix",
-   "name": "NoiseMix",
-   "desc": "ميكس أصوات للنوم: مطر وقطر ورياح وغيرها",
-   "versionName": "5.0",
-   "versionCode": 5,
-   "size": 36218336,
-   "sha256": "acf134c3119e6182b02e1f8edd4cf3c31e7787537d7ce7cf3160628415af6ca3",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.noisemix-5.apk",
-   "icon": "icons/com.shitoo.noisemix.png",
-   "note": "",
-   "updated": 1796836555862
-  },
-  {
-   "pkg": "com.shitoo.sayit",
-   "name": "SayIt",
-   "desc": "حوّل أي نص لصوت بصوت أم السعد",
-   "versionName": "3",
-   "versionCode": 3,
-   "size": 258611,
-   "sha256": "35b88b419c2b96f5a72467dbea953782518954f87344208447d0051e298f3f45",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.sayit-3.apk",
-   "icon": "icons/com.shitoo.sayit.png",
-   "note": "",
-   "updated": 1796836537716
-  },
-  {
-   "pkg": "com.shitoo.playalong",
-   "name": "PlayAlong",
-   "desc": "مشغل موسيقى بيكمل شغال جنب أي صوت تاني",
-   "versionName": "3",
-   "versionCode": 3,
-   "size": 91395,
-   "sha256": "c5ff194b2c03ac61ba5edcfe72b886992506e77b6ed06714a08b97ced6fade24",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.playalong-3.apk",
-   "icon": "icons/com.shitoo.playalong.png",
-   "note": "",
-   "updated": 1796836516008
+   "updated": 1796836769951
   }
  ]
 }
