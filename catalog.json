@@ -97,14 +97,14 @@
    "pkg": "com.shitoo.netradar",
    "name": "NetRadar",
    "desc": "يكشف الأجهزة المتصلة بنفس الواي فاي",
-   "versionName": "1.0",
-   "versionCode": 1,
-   "size": 451185,
-   "sha256": "520df4c2d7b05413ca02d8dafbd2a879b3e42856d9d8a72ee1dfc6a3065f4dfb",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.netradar-1.apk",
+   "versionName": "1.1",
+   "versionCode": 2,
+   "size": 459377,
+   "sha256": "cf73f98808f130296b175ed81b1ce8cd23065e75efeaf167cfb794c5fca351d1",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.netradar-2.apk",
    "icon": "icons/com.shitoo.netradar.png",
    "note": "",
-   "updated": 1796836731472
+   "updated": 1796836480272
   },
   {
    "pkg": "com.ahmed.pixcraft",
@@ -235,6 +235,45 @@
    "icon": "icons/com.omelsaad.wattnow.png",
    "note": "",
    "updated": 1796836769951
+  },
+  {
+   "pkg": "com.shitoo.noisemix",
+   "name": "NoiseMix",
+   "desc": "ميكس أصوات للنوم: مطر وقطر ورياح وغيرها",
+   "versionName": "5.0",
+   "versionCode": 5,
+   "size": 36218336,
+   "sha256": "acf134c3119e6182b02e1f8edd4cf3c31e7787537d7ce7cf3160628415af6ca3",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.noisemix-5.apk",
+   "icon": "icons/com.shitoo.noisemix.png",
+   "note": "",
+   "updated": 1796836555862
+  },
+  {
+   "pkg": "com.shitoo.sayit",
+   "name": "SayIt",
+   "desc": "حوّل أي نص لصوت بصوت أم السعد",
+   "versionName": "3",
+   "versionCode": 3,
+   "size": 258611,
+   "sha256": "35b88b419c2b96f5a72467dbea953782518954f87344208447d0051e298f3f45",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.sayit-3.apk",
+   "icon": "icons/com.shitoo.sayit.png",
+   "note": "",
+   "updated": 1796836537716
+  },
+  {
+   "pkg": "com.shitoo.playalong",
+   "name": "PlayAlong",
+   "desc": "مشغل موسيقى بيكمل شغال جنب أي صوت تاني",
+   "versionName": "3",
+   "versionCode": 3,
+   "size": 91395,
+   "sha256": "c5ff194b2c03ac61ba5edcfe72b886992506e77b6ed06714a08b97ced6fade24",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.playalong-3.apk",
+   "icon": "icons/com.shitoo.playalong.png",
+   "note": "",
+   "updated": 1796836516008
   }
  ]
 }
