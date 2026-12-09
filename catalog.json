@@ -240,14 +240,14 @@
    "pkg": "com.shitoo.noisemix",
    "name": "NoiseMix",
    "desc": "ميكس أصوات للنوم: مطر وقطر ورياح وغيرها",
-   "versionName": "5.0",
-   "versionCode": 5,
-   "size": 36218336,
-   "sha256": "acf134c3119e6182b02e1f8edd4cf3c31e7787537d7ce7cf3160628415af6ca3",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.noisemix-5.apk",
+   "versionName": "6.0",
+   "versionCode": 6,
+   "size": 36214240,
+   "sha256": "5d2b0367324a7d05d8e30ac1471b73402ba7f0e9bc640d8ad323fa94ff6af8de",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.noisemix-6.apk",
    "icon": "icons/com.shitoo.noisemix.png",
    "note": "",
-   "updated": 1796836555862
+   "updated": 1796836952582
   },
   {
    "pkg": "com.shitoo.sayit",
