@@ -18,14 +18,14 @@
    "pkg": "com.ahmed.applock",
    "name": "AppLock",
    "desc": "قفل التطبيقات بالبصمة وتحكم في الإنترنت لكل تطبيق",
-   "versionName": "24.0",
-   "versionCode": 24,
-   "size": 128058,
-   "sha256": "1efd7b8cdce7c74e353b1f4210aac4c95b58bc911911bd7b41fe981fc6f387ba",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.applock-24.apk",
+   "versionName": "25.0",
+   "versionCode": 25,
+   "size": 128070,
+   "sha256": "c828e4129af2956cb8061d12faf4187c9a390caecf0a536969c422bd714f004e",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.applock-25.apk",
    "icon": "icons/com.ahmed.applock.png",
    "note": "",
-   "updated": 1796836709873
+   "updated": 1796916621326
   },
   {
    "pkg": "com.shitoo.cutpro",
