@@ -175,14 +175,14 @@
    "pkg": "com.shitoo.store",
    "name": "ShItOo Store",
    "desc": "المتجر نفسه",
-   "versionName": "1.7.6",
-   "versionCode": 15,
+   "versionName": "1.7.7",
+   "versionCode": 16,
    "size": 78412,
-   "sha256": "9316243e8c49be9cf99ba5cf1fa6ad4c756491172728bb671cef8d7de762ed2e",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.store-15.apk",
+   "sha256": "827cb91a092ec948d6a13ec9f008221007d75b8e7ec3c78ee522e26feb9a0628",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.store-16.apk",
    "icon": "icons/com.shitoo.store.png",
    "note": "",
-   "updated": 1796916493242
+   "updated": 1796916866209
   },
   {
    "pkg": "com.ahmed.vidring",
