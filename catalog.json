@@ -149,14 +149,14 @@
    "pkg": "com.shitoo.salati",
    "name": "صلاتي",
    "desc": "مواقيت الصلاة والأذان وويدجتس",
-   "versionName": "1.33",
-   "versionCode": 34,
+   "versionName": "1.35",
+   "versionCode": 36,
    "size": 36868433,
-   "sha256": "fa64b5d11528b801de86cb82eb7af4b9359e0a639a3286182f8d54d0933f2667",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.salati-34.apk",
+   "sha256": "49bcb375c60c8a82c2d8703a480ab7bcf3e8896818b5b41a74c9fb654cfeef72",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.salati-36.apk",
    "icon": "icons/com.shitoo.salati.png",
    "note": "",
-   "updated": 1796836746806
+   "updated": 1796992335546
   },
   {
    "pkg": "com.ahmed.statussplit",
