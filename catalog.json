@@ -123,14 +123,14 @@
    "pkg": "com.ahmed.playvue",
    "name": "SamVideo",
    "desc": "مشغل فيديو",
-   "versionName": "3.7",
-   "versionCode": 13,
+   "versionName": "3.8",
+   "versionCode": 14,
    "size": 60721720,
-   "sha256": "fed7abe01159e47840006300482ba5e03a823fee26c1aac5f2c7ad98b4e5d619",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.playvue-13.apk",
+   "sha256": "c87fe9481b43ded78a82edf09631f68075fdfad1ae0f60e7bef5f353e7202f91",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.playvue-14.apk",
    "icon": "icons/com.ahmed.playvue.png",
    "note": "",
-   "updated": 1796836739350
+   "updated": 1797082098882
   },
   {
    "pkg": "com.shitoo.radio",
