@@ -266,14 +266,14 @@
    "pkg": "com.shitoo.playalong",
    "name": "PlayAlong",
    "desc": "مشغل موسيقى بيكمل شغال جنب أي صوت تاني",
-   "versionName": "4",
-   "versionCode": 4,
+   "versionName": "5",
+   "versionCode": 5,
    "size": 91395,
-   "sha256": "a27223a2bd02ce0aced5c352112b31249e3d198888fe9621a61490924d0d421d",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.playalong-4.apk",
+   "sha256": "6359cfa99ca23d0488d36ad3d92fa81cc5ef8d47895fb47f9f1779ee9dad2eb6",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.playalong-5.apk",
    "icon": "icons/com.shitoo.playalong.png",
    "note": "",
-   "updated": 1797153870805
+   "updated": 1797153934641
   }
  ]
 }
