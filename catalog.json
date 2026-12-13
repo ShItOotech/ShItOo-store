@@ -84,14 +84,14 @@
    "pkg": "com.shitoo.mixcraft",
    "name": "MixCraft",
    "desc": "خلاط صوت متعدد المسارات",
-   "versionName": "14",
-   "versionCode": 14,
-   "size": 2684591,
-   "sha256": "327288fb2b5493e8d26030c8f3e8276f24e4c738da0b4a1c815fe420a8bd9885",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.mixcraft-14.apk",
+   "versionName": "15",
+   "versionCode": 15,
+   "size": 2684603,
+   "sha256": "0a9c9a9f6fdc5363d2b3a94165cb353023d0c87223afc191554b6a0ba03de026",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.mixcraft-15.apk",
    "icon": "icons/com.shitoo.mixcraft.png",
    "note": "",
-   "updated": 1797162517793
+   "updated": 1797163860937
   },
   {
    "pkg": "com.shitoo.netradar",
