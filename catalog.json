@@ -279,14 +279,14 @@
    "pkg": "com.ahmed.wasl",
    "name": "وصل",
    "desc": "انقل ملفاتك وصورك بين الموبايل والكمبيوتر على نفس الواي فاي",
-   "versionName": "1.5",
-   "versionCode": 6,
-   "size": 780317,
-   "sha256": "be30e62744426b1c1d0e87c1952c867bd80579198a30f33c4ebc483379732d72",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.wasl-6.apk",
+   "versionName": "1.6",
+   "versionCode": 7,
+   "size": 784413,
+   "sha256": "4c50ec1249520732bc1eaae379b3e44daad6c7cd490abeca10bb8acdf14e427d",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.wasl-7.apk",
    "icon": "icons/com.ahmed.wasl.png",
-   "note": "وصل 1.5: أيقونة الإشعار اتغيّرت من شكل البلوتوث لشكل وصلة، ونص الإشعار بقى بيقول هل الاتصال مشفّر ولا لأ.",
-   "updated": 1797282083423
+   "note": "وصل 1.6: ثيم فاتح كامل تقدر تشغله من الشكل والثيمات، والألوان بتاعتك شغالة جواه.",
+   "updated": 1797282397232
   }
  ]
 }
