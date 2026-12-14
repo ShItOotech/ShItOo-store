@@ -18,14 +18,14 @@
    "pkg": "com.ahmed.applock",
    "name": "AppLock",
    "desc": "قفل التطبيقات بالبصمة وتحكم في الإنترنت لكل تطبيق",
-   "versionName": "27.0",
-   "versionCode": 27,
-   "size": 128070,
-   "sha256": "ea202f4bd42aac5c8433198f8f697f89b50a8be8feab876283be2823f6a41a6e",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.applock-27.apk",
+   "versionName": "28.0",
+   "versionCode": 28,
+   "size": 132166,
+   "sha256": "787bc2b27d72f7e91dddbcdee0e3f0f94835a73c7033dc2729a3a51f08ee3212",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.applock-28.apk",
    "icon": "icons/com.ahmed.applock.png",
-   "note": "لو معاك نسخة 24 من التطبيق، شيلها الأول قبل التحديث: مفتاح التوقيع اتغير.",
-   "updated": 1796917333403
+   "note": "AppLock 28.0: الإيقاف الإجباري وإلغاء التثبيت بقوا يطلبوا كلمة السر أو البصمة، والتطبيق بقى يقولك لو الحماية كانت واقفة ومن إمتى.",
+   "updated": 1797287746411
   },
   {
    "pkg": "com.shitoo.cutpro",
