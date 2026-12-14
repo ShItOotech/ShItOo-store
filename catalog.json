@@ -71,14 +71,14 @@
    "pkg": "com.ahmed.xdl",
    "name": "LinkSave",
    "desc": "تحميل فيديوهات من فيسبوك وانستجرام وX وتيك توك وغيرهم",
-   "versionName": "1.2",
-   "versionCode": 84,
-   "size": 22097909,
-   "sha256": "f7cc34550d9965a7f7a111ff5bcaa80729a6c7f87f0983fa6db2c5fea8732d36",
-   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.xdl-84.apk",
+   "versionName": "1.3",
+   "versionCode": 85,
+   "size": 22100577,
+   "sha256": "92f08ecbc5b2b9f1f625da887a495f394e6fe07211d9a0eaacf27173865bca98",
+   "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.xdl-85.apk",
    "icon": "icons/com.ahmed.xdl.png",
-   "note": "",
-   "updated": 1796836725564
+   "note": "لينكات X بقت تفتح من أكتر من مصدر، وكل رسائل التطبيق بقت عربي.",
+   "updated": 1797258613858
   },
   {
    "pkg": "com.shitoo.mixcraft",
