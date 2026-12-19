@@ -279,14 +279,14 @@
       "pkg": "com.ahmed.wasl",
       "name": "وصل",
       "desc": "انقل ملفاتك وصورك بين الموبايل والكمبيوتر على نفس الواي فاي",
-      "versionName": "1.25",
-      "versionCode": 26,
-      "size": 813085,
-      "sha256": "5bcbc26a148ced387f82db2df9fe2f6d94bf9508acc11fc5b0f6742d74faa1e7",
-      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.wasl-26.apk",
+      "versionName": "1.26",
+      "versionCode": 27,
+      "size": 817181,
+      "sha256": "f799307bda0151eb525559f54457c097a0c7e8d2dc6ceb451a89b5f71ca1a6a1",
+      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.wasl-27.apk",
       "icon": "icons/com.ahmed.wasl.png",
-      "note": "وصل 1.25: تصليح المكالمات: التطبيق بيطلب صلاحية الهاتف بنفسه ويظهر بانر لو مش مسموحة، والمكالمات بقت توصل للكمبيوتر بعد أي إعادة تشغيل للتطبيق.",
-      "updated": 1797708317173
+      "note": "وصل 1.26: تصليح تكرار الإشعارات: الموبايل بقى يحفظ عدّاد الأحداث ويكمّل منه، والكمبيوتر بيرمي أي حدث مكرر، وعدّاد الإشعارات بقى يعد الإشعارات الحقيقية.",
+      "updated": 1797709099509
     }
   ]
 }
