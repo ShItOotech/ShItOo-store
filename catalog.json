@@ -279,14 +279,14 @@
       "pkg": "com.ahmed.wasl",
       "name": "وصل",
       "desc": "انقل ملفاتك وصورك بين الموبايل والكمبيوتر على نفس الواي فاي",
-      "versionName": "1.24",
-      "versionCode": 25,
+      "versionName": "1.25",
+      "versionCode": 26,
       "size": 813085,
-      "sha256": "378e98257f8d2f22c768375a8ff7be602073c0e67b02778ce71ff3deef9caae2",
-      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.wasl-25.apk",
+      "sha256": "5bcbc26a148ced387f82db2df9fe2f6d94bf9508acc11fc5b0f6742d74faa1e7",
+      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.wasl-26.apk",
       "icon": "icons/com.ahmed.wasl.png",
-      "note": "وصل 1.24: صف مجلد الحفظ على الكمبيوتر بقى على الموبايل يعرض المسار الحقيقي للقراءة بس، والزرارين (تغيير/افتح) اتشالوا من الموبايل وبقوا على الكمبيوتر بس.",
-      "updated": 1797705154965
+      "note": "وصل 1.25: تحديث جديد، نزّله عشان تبقى على آخر نسخة.",
+      "updated": 1797708303499
     }
   ]
 }
