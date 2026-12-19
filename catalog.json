@@ -279,14 +279,14 @@
       "pkg": "com.ahmed.wasl",
       "name": "وصل",
       "desc": "انقل ملفاتك وصورك بين الموبايل والكمبيوتر على نفس الواي فاي",
-      "versionName": "1.12",
-      "versionCode": 13,
-      "size": 800797,
-      "sha256": "af7835ac38baa33f0e9cf0fbf1fd9b3eb1756b3b27af1e54437857c41c8583fc",
-      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.wasl-13.apk",
+      "versionName": "1.13",
+      "versionCode": 14,
+      "size": 804893,
+      "sha256": "d5e1cfc31b2c40ef730fb995ed7e7c7005b4233ff0fc998a9e99c90ef5ba264a",
+      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.wasl-14.apk",
       "icon": "icons/com.ahmed.wasl.png",
-      "note": "وصل 1.12: حدّث الموبايل الأول عشان ميزات نسخة الكمبيوتر الجديدة تشتغل، زي «افتح على الموبايل» من الإشعارات.",
-      "updated": 1797531156046
+      "note": "وصل 1.13: قايمة الفولدرات بقت تظهر كل فولدرات الموبايل والذاكرة الخارجية، زي Documents.",
+      "updated": 1797698938168
     }
   ]
 }
