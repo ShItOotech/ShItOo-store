@@ -285,8 +285,8 @@
       "sha256": "378e98257f8d2f22c768375a8ff7be602073c0e67b02778ce71ff3deef9caae2",
       "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.wasl-25.apk",
       "icon": "icons/com.ahmed.wasl.png",
-      "note": "وصل 1.24: تحديث جديد، نزّله عشان تبقى على آخر نسخة.",
-      "updated": 1797705124868
+      "note": "وصل 1.24: صف مجلد الحفظ على الكمبيوتر بقى على الموبايل يعرض المسار الحقيقي للقراءة بس، والزرارين (تغيير/افتح) اتشالوا من الموبايل وبقوا على الكمبيوتر بس.",
+      "updated": 1797705154965
     }
   ]
 }
