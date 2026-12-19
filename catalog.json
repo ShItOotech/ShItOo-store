@@ -279,14 +279,14 @@
       "pkg": "com.ahmed.wasl",
       "name": "وصل",
       "desc": "انقل ملفاتك وصورك بين الموبايل والكمبيوتر على نفس الواي فاي",
-      "versionName": "1.28",
-      "versionCode": 29,
-      "size": 817181,
-      "sha256": "2b3dff20bf1ae687ac027e97da6b49c0ee43282670a2bc5c03a00a612aa1e4b0",
-      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.wasl-29.apk",
+      "versionName": "1.29",
+      "versionCode": 30,
+      "size": 821277,
+      "sha256": "17721f0b129e0122ffba5c719804fe5967868f637a7ed7b5bec9741f5f8f9e78",
+      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.wasl-30.apk",
       "icon": "icons/com.ahmed.wasl.png",
-      "note": "وصل 1.28: فتح الإشعار: الضغط على إشعار على الكمبيوتر بقى يفتح المحادثة نفسها على الموبايل، مش التطبيق بس.",
-      "updated": 1797711171787
+      "note": "وصل 1.29: الفتح الفوري: تفعيل صلاحية «الظهور فوق التطبيقات» مرة واحدة يخلي الضغط على أي إشعار على الكمبيوتر يفتح المحادثة على الموبايل على طول من غير أي دوسة.",
+      "updated": 1797711387720
     }
   ]
 }
