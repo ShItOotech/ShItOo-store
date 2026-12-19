@@ -279,14 +279,14 @@
       "pkg": "com.ahmed.wasl",
       "name": "وصل",
       "desc": "انقل ملفاتك وصورك بين الموبايل والكمبيوتر على نفس الواي فاي",
-      "versionName": "1.15",
-      "versionCode": 16,
+      "versionName": "1.16",
+      "versionCode": 17,
       "size": 808989,
-      "sha256": "ea6f3e143763a5b4326e264850849d8c131764393b13711a79e28749759175ed",
-      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.wasl-16.apk",
+      "sha256": "fa9693ad5e3fbd9691f784847e6916148dec0a5c46a8151d28e5b44355d633bb",
+      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.wasl-17.apk",
       "icon": "icons/com.ahmed.wasl.png",
-      "note": "وصل 1.15: أسماء المكالمات بقت تظهر. التحديث ده بيطلب صلاحيتين جديدتين على الموبايل (سجل المكالمات وجهات الاتصال) وأندرويد هيسألك توافق عليهم أول ما تفتح التطبيق.",
-      "updated": 1797700236165
+      "note": "وصل 1.16: مصغرات الفيديو. نفس صلاحيات 1.15 (سجل المكالمات وجهات الاتصال) — مفيش صلاحيات جديدة.",
+      "updated": 1797700393099
     }
   ]
 }
