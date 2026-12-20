@@ -31,14 +31,14 @@
       "pkg": "com.shitoo.cutpro",
       "name": "CutPro",
       "desc": "محرر فيديو: قص وسرعة وفلاتر وتصدير بجودة عالية",
-      "versionName": "1.2",
-      "versionCode": 102,
-      "size": 123462,
-      "sha256": "114599b21dbbb7ad3376db1ac6a8e291f1098cfc91a068b87b17af92678a7cb9",
-      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.cutpro-1.2.apk",
+      "versionName": "1.3",
+      "versionCode": 103,
+      "size": 127558,
+      "sha256": "8fe78bfa33eb89c64514365808db2468816d63f1855add2ec454419da0099aa3",
+      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.shitoo.cutpro-1.3.apk",
       "icon": "icons/com.shitoo.cutpro.png",
-      "note": "كات برو 1.2: إصلاح: التطبيق كان بيقفل لحظة اختيار فيديو — اتصلح في 1.2.",
-      "updated": 1797771254622
+      "note": "كات برو 1.3: تصدير أسرع (فك الفريمات على 1080p).",
+      "updated": 1797773352077
     },
     {
       "pkg": "com.ahmed.dishtv",
