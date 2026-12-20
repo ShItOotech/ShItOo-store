@@ -123,14 +123,14 @@
       "pkg": "com.ahmed.playvue",
       "name": "SamVideo",
       "desc": "مشغل فيديو",
-      "versionName": "3.8",
-      "versionCode": 14,
-      "size": 60721720,
-      "sha256": "c87fe9481b43ded78a82edf09631f68075fdfad1ae0f60e7bef5f353e7202f91",
-      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.playvue-14.apk",
+      "versionName": "3.9",
+      "versionCode": 15,
+      "size": 60742200,
+      "sha256": "a1a1ce3b593a024ae2edb1a25bd7c56724059e98e7c1847d7da894c67e97ce58",
+      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.playvue-15.apk",
       "icon": "icons/com.ahmed.playvue.png",
-      "note": "",
-      "updated": 1797082098882
+      "note": "سام فيديو 3.9: نقل ونسخ الفيديوهات بين الفولدرات بقى شغال (اختيار الفولدر الهدف مرة واحدة بإذن دائم). النسخة دي بمفتاح توقيع جديد، فمش بتتحدّث فوق 3.8 — لازم تمسح القديمة الأول.",
+      "updated": 1797793478365
     },
     {
       "pkg": "com.shitoo.radio",
