@@ -71,14 +71,15 @@
       "pkg": "com.ahmed.xdl",
       "name": "LinkSave",
       "desc": "تحميل فيديوهات من فيسبوك وانستجرام وX وتيك توك وغيرهم",
-      "versionName": "1.5",
-      "versionCode": 87,
-      "size": 22105889,
-      "sha256": "eaf65625e8bf97cff83078603c80f51e182cd956dcfe31a231bb2e8a25117c28",
-      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.xdl-87.apk",
+      "versionName": "1.6",
+      "versionCode": 88,
+      "size": 22055061,
+      "sha256": "e8a767f2ba2fb15d1205b6cdf2fac0a48b060b928d351e76e750b58e335e3c8a",
+      "url": "https://github.com/ShItOotech/ShItOo-store/releases/download/apps/com.ahmed.xdl-88.apk",
       "icon": "icons/com.ahmed.xdl.png",
-      "note": "لو التحميل قال إن البوست مش متاح، جرّب تاني: النسخة دي بتعيد المحاولة على أكتر من مصدر.",
-      "updated": 1797272687806
+      "note": "لينك سيف 1.6: إصلاح بوستات الصور في تيك توك (مفيش زرار فيديو وهمي، والصورة والصوت بينزلوا صح). النسخة دي بمفتاح توقيع جديد، فلازم تمسح التطبيق القديم مرة واحدة قبل ما تنزّلها.",
+      "updated": 1797952566436,
+      "signerSha256": "9bfb498d568810d43da52b5fe249fdcc146bc724d81e7f8d1248de6f2d093a94"
     },
     {
       "pkg": "com.shitoo.mixcraft",
